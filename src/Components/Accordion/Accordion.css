@@ -1,0 +1,183 @@
+.bgblueacc {
+  background-color: var(--bluebg-color);
+  height: 160vh;
+  width: 100%;
+  padding-top: 30px;
+}
+
+.flex66 {
+  padding-inline: 300px;
+  margin-bottom: 30px;
+  
+}
+
+.left6 {
+  width: 50%;
+}
+.left6 span {
+  color: var(--white-color);
+}
+.left6 h1 {
+  color: var(--yellow-color);
+  font-size: 47px !important;
+  line-height: 160%;
+  font-weight: 500 !important;
+}
+
+.right6 {
+  width: 50%;
+}
+.right6 p {
+  color: var(--white-color);
+  font-size: 17px;
+  font-weight: 400;
+  word-spacing: 2px;
+  line-height: 160%;
+  /* text-align: center; */
+}
+
+/* Accordion container */
+.acc1 {
+  background-color: transparent !important;
+  border: 1px solid var(--greyborder-color) !important;
+  margin: 30px auto 0;
+  width: 1000px;
+  border-radius: 15px;
+  outline: none;
+}
+
+/* Accordion item */
+.acc1 .accordion-item {
+  background-color: var(--darkblue-color) !important;
+  padding-block: 15px !important;
+  border: none !important;
+  border-radius: 15px;
+  /* margin-bottom: 20px !important; spacing between items */
+}
+
+/* Accordion button (collapsed state) */
+.acc1 .accordion-button {
+  background-color: var(--darkblue-color) !important;
+  color: var(--white-color) !important;
+  font-weight: 500;
+  font-size: 18px !important;
+  border-radius: 15px;
+  line-height: 160%;
+  box-shadow: none;
+}
+.acc1 .accordion-button::after {
+  filter: invert(1); /* make arrow white */
+}
+
+/* Accordion button (open state) */
+.acc1 .accordion-button:not(.collapsed) {
+  background-color: var(--yellow-color) !important;
+  color: var(--black-color) !important;
+  border-radius: 15px 15px 0 0;
+}
+
+/* Accordion body (default) */
+.acc1 .accordion-body {
+  background-color: var(--yellow-color) !important;
+  color: var(--black-color) !important;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  opacity: 0;
+  transform: translateY(-10px);
+  border-radius: 0 0 15px 15px;
+}
+
+/* Accordion body (when open) */
+.acc1 .accordion-collapse.show .accordion-body {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animate accordion expand/collapse */
+.acc1 .accordion-collapse {
+  transition: height 0.4s ease, background-color 0.3s ease;
+  overflow: hidden;
+}
+
+
+@media (max-width: 992px) {
+
+.bgblueacc {
+  background-color: var(--bluebg-color);
+  height: 200vh;
+  width: 100%;
+  padding-top: 30px;
+}
+.left6 {
+  width: 100%;
+}
+
+.flex66
+{
+    padding-inline: 30px;
+}
+
+
+.left6 h1 {
+  color: var(--yellow-color);
+  font-size: 35px !important;
+  line-height: 120%;
+  font-weight: 500 !important;
+}
+
+.right6 {
+  width: 100%;
+}
+.right6 p {
+  color: var(--white-color);
+  font-size: 14px;
+  font-weight: 300;
+  word-spacing: 2px;
+  line-height: 160%;
+  margin-top: 20px;
+}
+.acc1 {
+  background-color: transparent !important;
+  border: 1px solid var(--greyborder-color) !important;
+  margin: 30px auto 0;
+  width: 320px;
+  border-radius: 15px;
+  outline: none;
+}
+
+.acc1 .accordion-button {
+  background-color: var(--darkblue-color) !important;
+  color: var(--white-color) !important;
+  font-weight: 500;
+  font-size: 14px !important;
+  border-radius: 15px;
+  line-height: 160%;
+  box-shadow: none;
+}
+.acc1 .accordion-item {
+  background-color: var(--darkblue-color) !important;
+  padding-block: 5px !important;
+  border: none !important;
+  border-radius: 15px;
+  margin-bottom: 0px !important; /* spacing between items */
+
+}
+
+.acc1 .accordion-body {
+  background-color: var(--yellow-color) !important;
+  color: var(--black-color) !important;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  opacity: 0;
+  transform: translateY(-10px);
+  font-size: 14px !important;
+  border-radius: 0 0 15px 15px;
+
+}
+
+
+
+
+
+
+
+
+}

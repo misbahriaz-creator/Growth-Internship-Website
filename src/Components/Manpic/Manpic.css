@@ -1,0 +1,107 @@
+.guypicbg
+{
+    background-color: var(--bluebg-color);
+    width: 100%;
+    height: 100vh;
+}
+.flexguy
+{
+    display: flex;
+    padding-inline: 150px;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+}
+.leftpicguy 
+{
+    width: 50%;
+}
+.leftpicguy img
+{
+width: 550px;
+height: 770px;
+}
+.rightguydiv
+{
+    width: 50%;
+    margin-top: 110px;
+}
+.rightguydiv h1{
+    font-size: 50px;
+    color: var(--white-color);
+    line-height: 140%;
+    font-weight: 600;
+     font-family: "Growthguy Now Medium", Sans-serif!important;
+
+}
+.rightguydiv span
+{
+    color: var(--yellow-color);
+}
+.rightguydiv p{
+    color: var(--white-color);
+         /* font-family: "Growthguy Now Medium", Sans-serif!important; */
+
+}
+
+.rightguydiv button
+{
+    width: 250px;
+    height: 53px;
+    font-size: 16px;
+    transition: transform 0.7s ease background-color 0.3s ease; /* smooth animation */
+}
+.rightguydiv button:hover
+{
+    background-color: var(--yellow-color);
+    /* width: 260px; expand slightly on hover */
+    transform: scale(1.05);
+}
+
+@media (max-width: 992px) {
+.guypicbg
+{
+    background-color: var(--bluebg-color);
+    width: 100%;
+    height: 200vh;
+}
+.flexguy
+{
+    
+    padding-inline: 30px;
+   
+    
+}
+.leftpicguy
+{
+    width: 100%;
+}
+.leftpicguy img
+{
+width: 360px;
+height: 520px;
+transform: translateX(-20px);
+}
+
+.rightguydiv h1{
+    /* margin-top: 380px; */
+    line-height: 150%;
+    font-weight: 600;
+    font-size: 30px;
+}
+.rightguydiv
+{
+    width: 100%;
+    margin-top: 20px;
+}
+.rightguydiv p{
+
+    font-size: 15px;
+}
+.rightguydiv button
+{
+    width: 200px;
+    height: 45px;
+    font-size: 14px;
+    transition: transform 0.7s ease background-color 0.3s ease; /* smooth animation */
+}
+}
